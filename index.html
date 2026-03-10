@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Modern Legal Counsel | Professional Portfolio</title>
+<!-- Tailwind CSS CDN with Plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts: Playfair Display & Inter -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<!-- Lucide Icons -->
+<script src="https://unpkg.com/lucide@latest"></script>
+<!-- BEGIN: Custom Configuration -->
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            charcoal: '#1E293B',
+            offwhite: '#F8FAFC',
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'serif'],
+            sans: ['Inter', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+<style data-purpose="typography">
+    body { font-family: 'Inter', sans-serif; color: #1E293B; }
+    h1, h2, h3, .font-serif { font-family: 'Playfair Display', serif; }
+  </style>
+<style data-purpose="animations">
+    .reveal { opacity: 0; transform: translateY(20px); transition: all 0.8s ease-out; }
+    .reveal.active { opacity: 1; transform: translateY(0); }
+  </style>
+<!-- END: Custom Configuration -->
+</head>
+<body class="bg-white text-charcoal antialiased">
+<!-- BEGIN: Sticky Navigation -->
+<header class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-md border-b border-slate-100">
+<nav class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between" data-purpose="main-navigation">
+<div class="text-xl font-serif font-bold tracking-tight">
+<a href="#home">LEGAL<span class="font-normal italic">CONSULT</span></a>
+</div>
+<!-- Desktop Menu -->
+<div class="hidden md:flex items-center space-x-8 text-sm font-medium uppercase tracking-widest">
+<a class="hover:text-slate-500 transition-colors" href="#home">Home</a>
+<a class="hover:text-slate-500 transition-colors" href="#about">About</a>
+<a class="hover:text-slate-500 transition-colors" href="#credentials">Credentials</a>
+<a class="hover:text-slate-500 transition-colors" href="#pricing">Pricing</a>
+<a class="hover:text-slate-500 transition-colors" href="#contact">Contact</a>
+</div>
+<div>
+<a class="bg-charcoal text-white px-6 py-3 text-xs font-bold uppercase tracking-widest hover:bg-slate-700 transition-all" href="#contact">
+          Book Consultation
+        </a>
+</div>
+</nav>
+</header>
+<!-- END: Sticky Navigation -->
+<main>
+<!-- BEGIN: Hero Section -->
+<section class="pt-32 pb-20 md:pt-48 md:pb-32 px-6" data-purpose="hero-banner" id="home">
+<div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+<div class="reveal">
+<h1 class="text-5xl md:text-7xl font-serif leading-tight mb-6">
+            Strategic Legal Counsel for the <span class="italic">Modern Enterprise</span>
+</h1>
+<p class="text-lg text-slate-500 mb-10 max-w-lg leading-relaxed">
+            Providing sophisticated legal frameworks and advisory services tailored for innovative businesses navigating complex regulatory landscapes.
+          </p>
+<div class="flex flex-wrap gap-4">
+<a class="bg-charcoal text-white px-8 py-4 text-sm font-bold uppercase tracking-widest hover:px-10 transition-all" href="#pricing">
+              View Services
+            </a>
+<button class="flex items-center gap-2 border border-slate-200 px-8 py-4 text-sm font-bold uppercase tracking-widest hover:bg-slate-50 transition-all">
+<i class="w-5 h-5" data-lucide="play-circle"></i> Watch Intro
+            </button>
+</div>
+</div>
+<div class="relative reveal delay-200">
+<div class="aspect-[4/5] bg-offwhite rounded-sm overflow-hidden border border-slate-100 relative group">
+<img alt="Professional Lawyer Portrait" class="object-cover w-full h-full grayscale hover:grayscale-0 transition-all duration-700" id="hero-image" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADRpskc4pHAmYSRUdkhVYTchms5gfeLuorROWQyJQpuDu1CeVFI9YhqAvbVY6koTC3r273IucBqSfpH8SlI_4KI-YBXrdmaNvpoJk6_Dc2vxYD_4tDzr3ueViOKuMzy5aWVVjwtUq_vG7bnKWQOA1MESv5tSUc1Wvh9w9BJsh4_cXAkeHPjzENr4lK22Y-isffUtJQIy8WyjiEKv86gdxlB82p7C8Hul82MNA9A4Fia3GXGxjPB6H6v9yS8eHykJ6dkoYuD8hBniA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-white/20 to-transparent"></div>
+</div>
+<!-- Decorative element -->
+<div class="absolute -bottom-6 -left-6 w-32 h-32 border-l border-b border-slate-200 -z-10"></div>
+</div>
+</div>
+</section>
+<!-- END: Hero Section -->
+<!-- BEGIN: About Section -->
+<section class="py-24 bg-offwhite px-6" data-purpose="philosophy-section" id="about">
+<div class="max-w-7xl mx-auto">
+<div class="grid md:grid-cols-2 gap-16 items-start">
+<div class="reveal">
+<span class="text-xs font-bold uppercase tracking-[0.3em] text-slate-400 mb-4 block">Our Approach</span>
+<h2 class="text-4xl font-serif mb-8">Philosophy of Practice</h2>
+<div class="space-y-6 text-slate-600 leading-relaxed">
+<p>
+                In an era of rapid digital transformation, legal counsel must be as agile as the ventures they represent. We move beyond reactive litigation to proactive strategic architecture.
+              </p>
+<p>
+                Every client engagement is built on the pillars of transparency, surgical precision, and a deep understanding of market dynamics. We don't just solve legal problems; we build sustainable business foundations.
+              </p>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-8 reveal delay-300">
+<div class="p-8 bg-white border border-slate-100 shadow-sm">
+<i class="w-8 h-8 mb-4 text-charcoal" data-lucide="shield-check"></i>
+<h3 class="font-serif text-xl mb-2">Risk Mitigation</h3>
+<p class="text-sm text-slate-500">Anticipating regulatory shifts before they impact your bottom line.</p>
+</div>
+<div class="p-8 bg-white border border-slate-100 shadow-sm">
+<i class="w-8 h-8 mb-4 text-charcoal" data-lucide="briefcase"></i>
+<h3 class="font-serif text-xl mb-2">Corporate Strategy</h3>
+<p class="text-sm text-slate-500">Aligning legal structures with long-term growth objectives.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: About Section -->
+<!-- BEGIN: Credentials Section -->
+<section class="py-24 px-6 bg-white" data-purpose="timeline-section" id="credentials">
+<div class="max-w-3xl mx-auto">
+<div class="text-center mb-20 reveal">
+<span class="text-xs font-bold uppercase tracking-[0.3em] text-slate-400 mb-4 block">The Journey</span>
+<h2 class="text-4xl font-serif">Education &amp; Experience</h2>
+</div>
+<!-- Vertical Timeline -->
+<div class="relative border-l border-slate-200 ml-4 md:ml-0 space-y-16 py-4">
+<!-- Timeline Item 1 -->
+<div class="relative pl-12 reveal">
+<div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-charcoal border-4 border-white"></div>
+<span class="text-xs font-bold text-slate-400 uppercase tracking-widest">2018 — Present</span>
+<h3 class="text-2xl font-serif mt-1">Lead Partner, Sterling &amp; Associates</h3>
+<p class="mt-4 text-slate-600">Managing complex M&amp;A transactions and international trade compliance for Fortune 500 tech firms.</p>
+</div>
+<!-- Timeline Item 2 -->
+<div class="relative pl-12 reveal">
+<div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-slate-200 border-4 border-white"></div>
+<span class="text-xs font-bold text-slate-400 uppercase tracking-widest">2014 — 2018</span>
+<h3 class="text-2xl font-serif mt-1">Senior Associate, Global Law Group</h3>
+<p class="mt-4 text-slate-600">Specialized in intellectual property litigation and venture capital financing rounds.</p>
+</div>
+<!-- Timeline Item 3 -->
+<div class="relative pl-12 reveal">
+<div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-slate-200 border-4 border-white"></div>
+<span class="text-xs font-bold text-slate-400 uppercase tracking-widest">2012 — 2014</span>
+<h3 class="text-2xl font-serif mt-1">Harvard Law School, J.D.</h3>
+<p class="mt-4 text-slate-600">Graduated Cum Laude with a focus on International Commercial Law and Arbitration.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Credentials Section -->
+<!-- BEGIN: Pricing Section -->
+<section class="py-24 bg-offwhite px-6" data-purpose="pricing-tables" id="pricing">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-16 reveal">
+<h2 class="text-4xl font-serif mb-4">Engagement Models</h2>
+<p class="text-slate-500">Predictable investment for premium legal advisory.</p>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="bg-white p-10 border border-slate-100 reveal transition-transform hover:-translate-y-2">
+<h3 class="font-serif text-2xl mb-2">Advisory</h3>
+<div class="text-3xl font-light mb-6">$1,500 <span class="text-sm text-slate-400 uppercase tracking-widest">/mo</span></div>
+<ul class="space-y-4 mb-10 text-sm text-slate-600">
+<li class="flex items-center gap-3"><i class="w-4 h-4" data-lucide="check"></i> 5 Hours of Consultation</li>
+<li class="flex items-center gap-3"><i class="w-4 h-4" data-lucide="check"></i> Email Support (24hr response)</li>
+<li class="flex items-center gap-3"><i class="w-4 h-4" data-lucide="check"></i> Contract Review (Basic)</li>
+</ul>
+<button class="w-full border border-charcoal py-4 text-xs font-bold uppercase tracking-widest hover:bg-charcoal hover:text-white transition-all">Select Plan</button>
+</div>
+<!-- Card 2 (Featured) -->
+<div class="bg-white p-10 border-2 border-charcoal relative reveal delay-100 transition-transform hover:-translate-y-2">
+<div class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-charcoal text-white text-[10px] font-bold uppercase tracking-[0.2em] px-4 py-1">Most Popular</div>
+<h3 class="font-serif text-2xl mb-2">Strategic</h3>
+<div class="text-3xl font-light mb-6">$3,500 <span class="text-sm text-slate-400 uppercase tracking-widest">/mo</span></div>
+<ul class="space-y-4 mb-10 text-sm text-slate-600">
+<li class="flex items-center gap-3 font-medium text-charcoal"><i class="w-4 h-4" data-lucide="check"></i> 15 Hours of Consultation</li>
+<li class="flex items-center gap-3"><i class="w-4 h-4" data-lucide="check"></i> Priority Support (4hr response)</li>
+<li class="flex items-center gap-3"><i class="w-4 h-4" data-lucide="check"></i> Full Document Drafting</li>
+<li class="flex items-center gap-3"><i class="w-4 h-4" data-lucide="check"></i> Quarterly Board Attendance</li>
+</ul>
+<button class="w-full bg-charcoal text-white py-4 text-xs font-bold uppercase tracking-widest hover:bg-slate-700 transition-all">Select Plan</button>
+</div>
+<!-- Card 3 -->
+<div class="bg-white p-10 border border-slate-100 reveal delay-200 transition-transform hover:-translate-y-2">
+<h3 class="font-serif text-2xl mb-2">Enterprise</h3>
+<div class="text-3xl font-light mb-6">Custom <span class="text-sm text-slate-400 uppercase tracking-widest">/quote</span></div>
+<ul class="space-y-4 mb-10 text-sm text-slate-600">
+<li class="flex items-center gap-3"><i class="w-4 h-4" data-lucide="check"></i> Outsourced General Counsel</li>
+<li class="flex items-center gap-3"><i class="w-4 h-4" data-lucide="check"></i> Global Compliance Audit</li>
+<li class="flex items-center gap-3"><i class="w-4 h-4" data-lucide="check"></i> M&amp;A Transaction Support</li>
+</ul>
+<button class="w-full border border-charcoal py-4 text-xs font-bold uppercase tracking-widest hover:bg-charcoal hover:text-white transition-all">Contact Us</button>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Pricing Section -->
+<!-- BEGIN: Contact Section -->
+<section class="py-24 px-6 bg-white" data-purpose="contact-form-section" id="contact">
+<div class="max-w-7xl mx-auto">
+<div class="grid md:grid-cols-2 gap-20">
+<div class="reveal">
+<h2 class="text-4xl font-serif mb-8">Begin the Dialogue</h2>
+<form class="space-y-6">
+<div class="grid grid-cols-2 gap-4">
+<input class="w-full border-0 border-b border-slate-200 py-3 px-0 focus:ring-0 focus:border-charcoal placeholder:text-slate-400 text-sm" placeholder="First Name" type="text"/>
+<input class="w-full border-0 border-b border-slate-200 py-3 px-0 focus:ring-0 focus:border-charcoal placeholder:text-slate-400 text-sm" placeholder="Last Name" type="text"/>
+</div>
+<input class="w-full border-0 border-b border-slate-200 py-3 px-0 focus:ring-0 focus:border-charcoal placeholder:text-slate-400 text-sm" placeholder="Email Address" type="email"/>
+<textarea class="w-full border-0 border-b border-slate-200 py-3 px-0 focus:ring-0 focus:border-charcoal placeholder:text-slate-400 text-sm" placeholder="Tell us about your requirements..." rows="4"></textarea>
+<button class="bg-charcoal text-white px-10 py-4 text-xs font-bold uppercase tracking-widest hover:bg-slate-700 transition-all" type="submit">Send Inquiry</button>
+</form>
+</div>
+<div class="reveal delay-200 flex flex-col justify-center space-y-12">
+<div>
+<h4 class="text-xs font-bold uppercase tracking-[0.2em] text-slate-400 mb-4">Location</h4>
+<p class="text-lg font-serif">1200 Avenue of the Americas<br/>New York, NY 10036</p>
+</div>
+<div>
+<h4 class="text-xs font-bold uppercase tracking-[0.2em] text-slate-400 mb-4">Communications</h4>
+<p class="text-lg font-serif">inquiry@legalconsult.com<br/>+1 (212) 555-0198</p>
+</div>
+<div class="flex gap-6">
+<a class="text-slate-400 hover:text-charcoal transition-colors" href="#"><i class="w-5 h-5" data-lucide="linkedin"></i></a>
+<a class="text-slate-400 hover:text-charcoal transition-colors" href="#"><i class="w-5 h-5" data-lucide="twitter"></i></a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Contact Section -->
+</main>
+<!-- BEGIN: Footer -->
+<footer class="py-12 border-t border-slate-100 px-6 bg-white">
+<div class="max-w-7xl mx-auto flex flex-col md:row items-center justify-between gap-8">
+<div class="text-xs font-bold uppercase tracking-widest text-slate-400">
+        © 2024 LegalConsult Portfolio. All rights reserved.
+      </div>
+<div class="flex gap-8 text-[10px] font-bold uppercase tracking-[0.2em] text-slate-500">
+<a class="hover:text-charcoal transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-charcoal transition-colors" href="#">Terms of Service</a>
+<a class="hover:text-charcoal transition-colors" href="#">Legal Notice</a>
+</div>
+</div>
+</footer>
+<!-- END: Footer -->
+<!-- BEGIN: Scripts -->
+<script data-purpose="icon-initialization">
+    lucide.createIcons();
+  </script>
+<script data-purpose="reveal-animations">
+    // Simple intersection observer for reveal effects
+    const observerOptions = {
+      threshold: 0.1
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('active');
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+<script data-purpose="smooth-scroll-offset">
+    // Adjust scroll position for sticky header
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          const headerOffset = 80;
+          const elementPosition = target.getBoundingClientRect().top;
+          const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+          window.scrollTo({
+            top: offsetPosition,
+            behavior: "smooth"
+          });
+        }
+      });
+    });
+  </script>
+<!-- END: Scripts -->
+</body></html>
